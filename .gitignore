@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyd
+*.obj
+build/
+saves/
+gomoku_md/
+指令.txt
+目標.md
+font.ttc
+tests_and_analysis/test_result/
+tests_and_analysis/test_log/
